@@ -1,0 +1,358 @@
+/* ============================================================
+   JUUL SANDERS — PORTFOLIO
+   Warm & horeca: diep groen, crème en koper.
+   ============================================================ */
+
+:root {
+  --groen: #14312a;
+  --groen-diep: #0d221d;
+  --creme: #f7f1e6;
+  --creme-donker: #efe6d4;
+  --koper: #c4924f;
+  --koper-licht: #e0b578;
+  --inkt: #22322c;
+  --wit-zacht: #fbf8f1;
+  --schaduw: 0 20px 60px rgba(13, 34, 29, 0.12);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--inkt);
+  background: var(--creme);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 { font-family: "Playfair Display", serif; line-height: 1.15; }
+a { color: var(--koper); }
+
+.accent { color: var(--koper); }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+/* ---------- Scroll-voortgangsbalk ---------- */
+.progress-bar {
+  position: fixed; top: 0; left: 0; height: 4px; width: 0%;
+  background: linear-gradient(90deg, var(--koper), var(--koper-licht));
+  z-index: 1000;
+  transition: width .1s linear;
+}
+
+/* ---------- Navigatie ---------- */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 40px;
+  transition: background .35s ease, padding .35s ease, box-shadow .35s ease;
+}
+.nav.scrolled {
+  background: rgba(13, 34, 29, 0.88);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  padding: 12px 40px;
+  box-shadow: 0 6px 30px rgba(0,0,0,.25);
+}
+.nav-logo {
+  font-family: "Playfair Display", serif; font-size: 1.35rem; font-weight: 700;
+  color: var(--creme); text-decoration: none; letter-spacing: .3px;
+}
+.nav-logo span { color: var(--koper-licht); }
+.nav-links { display: flex; gap: 26px; align-items: center; }
+.nav-links a {
+  color: var(--creme); text-decoration: none; font-size: .92rem; font-weight: 500;
+  opacity: .85; transition: opacity .2s ease, color .2s ease;
+}
+.nav-links a:hover { opacity: 1; color: var(--koper-licht); }
+.nav-cta {
+  border: 1.5px solid var(--koper); border-radius: 999px; padding: 7px 18px;
+  color: var(--koper-licht) !important; opacity: 1 !important;
+  transition: background .25s ease, color .25s ease !important;
+}
+.nav-cta:hover { background: var(--koper); color: var(--groen-diep) !important; }
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center; position: relative; overflow: hidden;
+  background:
+    radial-gradient(900px 500px at 85% 15%, rgba(196, 146, 79, 0.14), transparent 60%),
+    radial-gradient(700px 460px at 10% 85%, rgba(196, 146, 79, 0.08), transparent 60%),
+    linear-gradient(180deg, var(--groen-diep) 0%, var(--groen) 100%);
+  color: var(--creme);
+  padding: 120px 24px 80px;
+}
+.hero-deco {
+  position: absolute; border-radius: 50%; pointer-events: none;
+  border: 1.5px solid rgba(196, 146, 79, 0.25);
+  will-change: transform;
+}
+.deco-1 { width: 420px; height: 420px; top: -120px; right: -100px; }
+.deco-2 { width: 220px; height: 220px; bottom: 10%; left: -70px; border-style: dashed; }
+.deco-3 {
+  width: 620px; height: 620px; top: 45%; left: 55%;
+  border-color: rgba(196, 146, 79, 0.10);
+}
+.hero-eyebrow {
+  text-transform: uppercase; letter-spacing: 4px; font-size: .8rem; font-weight: 600;
+  color: var(--koper-licht); margin-bottom: 18px;
+}
+.hero-title { font-size: clamp(3.2rem, 10vw, 7rem); font-weight: 900; }
+.hero-title span { display: inline-block; }
+.hero-badge {
+  display: inline-block; margin-top: 24px;
+  padding: 10px 24px; border-radius: 999px;
+  background: rgba(196, 146, 79, 0.15);
+  border: 1.5px solid var(--koper);
+  color: var(--koper-licht); font-weight: 700; font-size: .95rem;
+  letter-spacing: .5px;
+  box-shadow: 0 0 30px rgba(196, 146, 79, 0.25);
+  animation: badge-gloed 3s ease-in-out infinite;
+}
+@keyframes badge-gloed {
+  0%, 100% { box-shadow: 0 0 20px rgba(196, 146, 79, 0.2); }
+  50% { box-shadow: 0 0 40px rgba(196, 146, 79, 0.45); }
+}
+.hero-sub {
+  max-width: 560px; margin: 26px auto 0; font-size: 1.15rem; opacity: .92;
+  font-family: "Playfair Display", serif; font-style: italic;
+}
+.hero-sub em { color: var(--koper-licht); font-style: italic; }
+.hero-actions { margin-top: 40px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 600; font-size: .95rem;
+  padding: 14px 30px; border-radius: 999px;
+  transition: transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease;
+}
+.btn-primary {
+  background: linear-gradient(120deg, var(--koper), var(--koper-licht));
+  color: var(--groen-diep);
+  box-shadow: 0 10px 30px rgba(196, 146, 79, 0.35);
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(196, 146, 79, 0.5); }
+.btn-ghost { border: 1.5px solid rgba(247, 241, 230, 0.4); color: var(--creme); }
+.btn-ghost:hover { border-color: var(--koper-licht); color: var(--koper-licht); transform: translateY(-3px); }
+.btn-groot { font-size: 1.05rem; padding: 18px 40px; }
+
+.scroll-hint {
+  position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%);
+  width: 26px; height: 44px; border: 2px solid rgba(247,241,230,.45); border-radius: 999px;
+}
+.scroll-hint span {
+  position: absolute; top: 8px; left: 50%; width: 4px; height: 9px;
+  background: var(--koper-licht); border-radius: 4px; transform: translateX(-50%);
+  animation: scrolldot 1.8s ease-in-out infinite;
+}
+@keyframes scrolldot {
+  0%, 100% { transform: translate(-50%, 0); opacity: 1; }
+  60% { transform: translate(-50%, 14px); opacity: 0; }
+}
+
+/* ---------- Secties ---------- */
+.section { padding: 110px 0; }
+.section-light { background: var(--creme); }
+.section-dark {
+  background:
+    radial-gradient(700px 400px at 90% 10%, rgba(196,146,79,.10), transparent 60%),
+    linear-gradient(180deg, var(--groen) 0%, var(--groen-diep) 100%);
+  color: var(--creme);
+}
+.section-eyebrow {
+  text-transform: uppercase; letter-spacing: 4px; font-size: .78rem; font-weight: 700;
+  color: var(--koper); margin-bottom: 12px;
+}
+.section-title { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 700; margin-bottom: 46px; }
+
+/* ---------- Over mij ---------- */
+.over-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 50px; align-items: center; }
+.over-tekst p { margin-bottom: 18px; font-size: 1.06rem; }
+.foto-frame {
+  aspect-ratio: 4 / 5; border-radius: 18px; position: relative;
+  background: linear-gradient(160deg, var(--groen) 0%, var(--groen-diep) 100%);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  box-shadow: var(--schaduw); overflow: hidden;
+}
+.foto-frame::before {
+  content: ""; position: absolute; inset: 14px;
+  border: 1.5px solid rgba(196,146,79,.4); border-radius: 12px;
+}
+.foto-monogram {
+  font-family: "Playfair Display", serif; font-size: 5rem; font-weight: 900;
+  color: var(--koper-licht);
+}
+.foto-hint { color: rgba(247,241,230,.55); font-size: .82rem; text-align: center; margin-top: 8px; }
+
+.stats {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  margin-top: 70px; text-align: center;
+}
+.stat {
+  background: var(--wit-zacht); border-radius: 16px; padding: 30px 16px;
+  box-shadow: var(--schaduw);
+}
+.stat-num {
+  display: block; font-family: "Playfair Display", serif; font-weight: 900;
+  font-size: 3rem; color: var(--groen);
+}
+.stat-label { font-size: .88rem; color: #5c6b64; }
+
+/* ---------- Kwaliteiten ---------- */
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.card {
+  background: rgba(247, 241, 230, 0.06);
+  border: 1px solid rgba(196, 146, 79, 0.25);
+  border-radius: 18px; padding: 30px 24px;
+  transition: transform .3s ease, background .3s ease, border-color .3s ease;
+}
+.card:hover {
+  transform: translateY(-8px);
+  background: rgba(247, 241, 230, 0.10);
+  border-color: var(--koper);
+}
+.card-icon { font-size: 2rem; margin-bottom: 14px; }
+.card h3 { font-size: 1.25rem; margin-bottom: 10px; color: var(--koper-licht); }
+.card p { font-size: .93rem; opacity: .88; }
+
+.eerlijk {
+  margin-top: 46px; padding: 26px 30px; border-left: 3px solid var(--koper);
+  background: rgba(196, 146, 79, 0.08); border-radius: 0 14px 14px 0;
+  font-size: .98rem; max-width: 720px;
+}
+
+/* ---------- Tijdlijn ---------- */
+.timeline { position: relative; padding-left: 34px; max-width: 720px; }
+.timeline::before {
+  content: ""; position: absolute; left: 8px; top: 6px; bottom: 6px; width: 2px;
+  background: linear-gradient(180deg, var(--koper), rgba(196,146,79,.15));
+}
+.tl-item { position: relative; padding-bottom: 46px; }
+.tl-item:last-child { padding-bottom: 0; }
+.tl-dot {
+  position: absolute; left: -34px; top: 6px; width: 18px; height: 18px;
+  border-radius: 50%; background: var(--creme); border: 3px solid var(--koper);
+}
+.tl-dot-accent { background: var(--koper); box-shadow: 0 0 0 6px rgba(196,146,79,.2); }
+.tl-dot-goud {
+  background: linear-gradient(135deg, #e8c476, var(--koper));
+  border-color: #e8c476;
+  box-shadow: 0 0 0 6px rgba(232,196,118,.25), 0 0 18px rgba(232,196,118,.5);
+}
+.tl-jaar {
+  text-transform: uppercase; letter-spacing: 2.5px; font-size: .74rem; font-weight: 700;
+  color: var(--koper);
+}
+.tl-content h3 { font-size: 1.35rem; margin: 6px 0 8px; }
+.tl-content p { font-size: .97rem; color: #46554e; }
+
+/* ---------- Uit mijn keuken (galerij) ---------- */
+.galerij { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.galerij-item {
+  margin: 0; border-radius: 18px; overflow: hidden; position: relative;
+  aspect-ratio: 3 / 4; box-shadow: var(--schaduw); background: var(--creme-donker);
+}
+.galerij-item img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform .6s cubic-bezier(.22,.61,.36,1);
+}
+.galerij-item:hover img { transform: scale(1.06); }
+.galerij-item figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  padding: 40px 18px 16px; font-size: .88rem; font-weight: 600; color: var(--creme);
+  background: linear-gradient(180deg, transparent, rgba(13,34,29,.85));
+}
+.galerij-item.breed { grid-column: span 2; aspect-ratio: auto; }
+.tl-foto {
+  display: block; margin-top: 16px; max-width: 280px; width: 100%;
+  border-radius: 14px; box-shadow: var(--schaduw);
+  border: 1.5px solid rgba(196,146,79,.35);
+}
+
+/* ---------- Projecten ---------- */
+.projecten-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+.project {
+  border-radius: 18px; overflow: hidden;
+  background: rgba(247, 241, 230, 0.05);
+  border: 1px solid rgba(196, 146, 79, 0.2);
+  transition: transform .3s ease, border-color .3s ease;
+}
+.project:hover { transform: translateY(-8px); border-color: var(--koper); }
+.project-kop {
+  height: 130px; display: flex; align-items: center; justify-content: center;
+  font-family: "Playfair Display", serif; font-weight: 900; font-size: 2.6rem;
+  color: rgba(247, 241, 230, 0.9); letter-spacing: 2px;
+}
+.kop-1 { background: linear-gradient(120deg, #6d4a24, var(--koper)); }
+.kop-2 { background: linear-gradient(120deg, #2c4a3e, #48705f); }
+.kop-3 { background: linear-gradient(120deg, #52351c, #8a6234); }
+.kop-4 { background: linear-gradient(120deg, #1d3b32, #35594b); }
+.project-body { padding: 26px 26px 30px; }
+.project-body h3 { font-size: 1.25rem; color: var(--koper-licht); margin-bottom: 10px; }
+.project-body p { font-size: .93rem; opacity: .88; }
+
+/* ---------- Stage CTA ---------- */
+.section-cta {
+  background:
+    radial-gradient(800px 400px at 50% 0%, rgba(196,146,79,.18), transparent 65%),
+    var(--creme-donker);
+  text-align: center;
+}
+.cta-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 26px;
+  max-width: 820px; margin: 0 auto; text-align: left;
+}
+.cta-blok {
+  background: var(--wit-zacht); border-radius: 18px; padding: 34px;
+  box-shadow: var(--schaduw);
+}
+.cta-blok h3 { color: var(--groen); font-size: 1.3rem; margin-bottom: 14px; }
+.cta-blok ul { list-style: none; }
+.cta-blok li { padding: 7px 0 7px 30px; position: relative; font-size: .97rem; }
+.cta-blok li::before {
+  content: "✓"; position: absolute; left: 0; color: var(--koper); font-weight: 700;
+}
+.cta-actie { margin-top: 50px; }
+.cta-klein { margin-top: 16px; font-size: .9rem; color: #6b7a72; }
+
+/* ---------- Footer ---------- */
+.footer {
+  background: var(--groen-diep); color: rgba(247,241,230,.75);
+  text-align: center; padding: 44px 24px; font-size: .92rem;
+}
+.footer-klein { margin-top: 6px; font-size: .78rem; opacity: .55; }
+
+/* ---------- Scroll-animaties (reveal) ---------- */
+.reveal {
+  opacity: 0; transform: translateY(34px);
+  transition: opacity .8s cubic-bezier(.22,.61,.36,1), transform .8s cubic-bezier(.22,.61,.36,1);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.d1 { transition-delay: .12s; }
+.d2 { transition-delay: .24s; }
+.d3 { transition-delay: .36s; }
+.d4 { transition-delay: .48s; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .scroll-hint span { animation: none; }
+}
+
+/* ---------- Mobiel ---------- */
+@media (max-width: 820px) {
+  .nav { padding: 14px 18px; }
+  .nav-links { gap: 14px; }
+  .nav-links a:not(.nav-cta) { display: none; }
+  .over-grid { grid-template-columns: 1fr; }
+  .foto-frame { max-width: 320px; margin: 0 auto; }
+  .cards { grid-template-columns: 1fr 1fr; }
+  .projecten-grid { grid-template-columns: 1fr; }
+  .cta-grid { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr; }
+  .section { padding: 80px 0; }
+}
