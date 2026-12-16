@@ -14,7 +14,7 @@ C = {
  'nl': dict(
   title='Cv Juul Sanders', role='Horeca-allrounder', place='Eindhoven, Nederland',
   site_label='Portfolio', avail_h='Beschikbaar voor stage',
-  avail=[('Periode', '8 februari – 19 juni 2027'), ('Uren', '722 (19 weken × 38 uur)'), ('Afdeling', 'Keuken, bediening, housekeeping of front office'), ('Waar', 'Een hotel in Oostenrijk')],
+  avail=[('Periode', '8 februari – 19 juni 2027'), ('Uren', '722 (19 weken × 38 uur)'), ('Afdeling', 'Keuken, bediening, housekeeping of front office'), ('Waar', 'Hotel of restaurant, in Nederland of het buitenland')],
   profile_h='Profiel',
   profile='Negentien jaar, Nederlands kampioen koken (vmbo, 2024) en sinds mijn dertiende in de keuken van het restaurant van mijn vader, tot 400 couverts per dag. Gespecialiseerd in patisserie tijdens mijn stage bij Beyond. Doelgericht, doorzetter, vriendelijk; ik werk hard, vraag door en houd de sfeer goed.',
   exp_h='Ervaring',
@@ -36,7 +36,7 @@ C = {
  'en': dict(
   title='CV Juul Sanders', role='Hospitality all-rounder', place='Eindhoven, the Netherlands',
   site_label='Portfolio', avail_h='Available for an internship',
-  avail=[('Period', '8 February – 19 June 2027'), ('Hours', '722 (19 weeks × 38 hours)'), ('Department', 'Kitchen, service, housekeeping or front office'), ('Where', 'A hotel in Austria')],
+  avail=[('Period', '8 February – 19 June 2027'), ('Hours', '722 (19 weeks × 38 hours)'), ('Department', 'Kitchen, service, housekeeping or front office'), ('Where', 'Hotel or restaurant, in the Netherlands or abroad')],
   profile_h='Profile',
   profile='Nineteen, Dutch national cooking champion (vocational level, 2024) and in the kitchen of my father\u2019s restaurant since I was thirteen, up to 400 covers a day. Specialised in pastry during my internship at Beyond. Goal-oriented, persistent, friendly; I work hard, ask questions and keep the mood good.',
   exp_h='Experience',
@@ -58,7 +58,7 @@ C = {
  'de': dict(
   title='Lebenslauf Juul Sanders', role='Allrounder in der Gastronomie', place='Eindhoven, Niederlande',
   site_label='Portfolio', avail_h='Verfügbar für ein Praktikum',
-  avail=[('Zeitraum', '8. Februar – 19. Juni 2027'), ('Stunden', '722 (19 Wochen × 38 Stunden)'), ('Abteilung', 'Küche, Service, Housekeeping oder Rezeption'), ('Wo', 'Ein Hotel in Österreich')],
+  avail=[('Zeitraum', '8. Februar – 19. Juni 2027'), ('Stunden', '722 (19 Wochen × 38 Stunden)'), ('Abteilung', 'Küche, Service, Housekeeping oder Rezeption'), ('Wo', 'Hotel oder Restaurant, In- und Ausland')],
   profile_h='Profil',
   profile='Neunzehn Jahre, niederländischer Meister im Kochen (Berufsschule, 2024) und seit meinem dreizehnten Lebensjahr in der Küche des Restaurants meines Vaters, bis zu 400 Gedecke am Tag. Spezialisiert auf Patisserie während meines Praktikums bei Beyond. Zielstrebig, ausdauernd, freundlich; ich arbeite hart, frage nach und sorge für gute Stimmung.',
   exp_h='Erfahrung',

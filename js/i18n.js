@@ -2,18 +2,18 @@
 window.I18N = {
   meta: {
     nl: {
-      title: 'Juul Sanders — horeca-allrounder, hotelstage Oostenrijk 2027',
-      desc: 'Juul Sanders, 19, Nederlands kampioen koken (vmbo 2024). Zoekt een hotelstage in Oostenrijk van 8 februari tot 19 juni 2027: keuken, bediening, housekeeping of front office.',
+      title: 'Juul Sanders — horeca-allrounder, stage 2027',
+      desc: 'Juul Sanders, 19, Nederlands kampioen koken (vmbo 2024). Zoekt een stage in een hotel of restaurant van 8 februari tot 19 juni 2027: keuken, bediening, housekeeping of front office.',
       subject: { none: 'Stage 2027', keuken: 'Stage 2027 – keuken', bediening: 'Stage 2027 – bediening', housekeeping: 'Stage 2027 – housekeeping', frontoffice: 'Stage 2027 – front office' }
     },
     en: {
-      title: 'Juul Sanders — hospitality all-rounder, hotel internship Austria 2027',
-      desc: 'Juul Sanders, 19, Dutch national cooking champion (vmbo 2024). Looking for a hotel internship in Austria from 8 February to 19 June 2027: kitchen, service, housekeeping or front office.',
+      title: 'Juul Sanders — hospitality all-rounder, internship 2027',
+      desc: 'Juul Sanders, 19, Dutch national cooking champion (vmbo 2024). Looking for an internship in a hotel or restaurant from 8 February to 19 June 2027: kitchen, service, housekeeping or front office.',
       subject: { none: 'Internship 2027', keuken: 'Internship 2027 – kitchen', bediening: 'Internship 2027 – service', housekeeping: 'Internship 2027 – housekeeping', frontoffice: 'Internship 2027 – front office' }
     },
     de: {
-      title: 'Juul Sanders — Allrounder in der Gastronomie, Hotelpraktikum Österreich 2027',
-      desc: 'Juul Sanders, 19, niederländischer Meister im Kochen (vmbo 2024). Sucht ein Hotelpraktikum in Österreich vom 8. Februar bis 19. Juni 2027: Küche, Service, Housekeeping oder Rezeption.',
+      title: 'Juul Sanders — Allrounder in der Gastronomie, Praktikum 2027',
+      desc: 'Juul Sanders, 19, niederländischer Meister im Kochen (vmbo 2024). Sucht ein Praktikum in einem Hotel oder Restaurant vom 8. Februar bis 19. Juni 2027: Küche, Service, Housekeeping oder Rezeption.',
       subject: { none: 'Praktikum 2027', keuken: 'Praktikum 2027 – Küche', bediening: 'Praktikum 2027 – Service', housekeeping: 'Praktikum 2027 – Housekeeping', frontoffice: 'Praktikum 2027 – Rezeption' }
     }
   },
@@ -22,7 +22,7 @@ window.I18N = {
     'nav.over': 'About me', 'nav.afd': 'Departments', 'nav.weg': 'My path', 'nav.keuken': 'From my kitchen', 'nav.proj': 'Projects', 'nav.stage': 'Internship 2027',
 
     'hero.kampioen': 'Dutch national cooking champion, vmbo 2024',
-    'hero.sub': 'Hospitality all-rounder from Eindhoven. I am looking for a hotel internship in Austria, from 8 February to 19 June 2027: in the kitchen, in service, in housekeeping or at the front office.',
+    'hero.sub': 'Hospitality all-rounder from Eindhoven. I am looking for an internship in a hotel or restaurant, from 8 February to 19 June 2027: in the kitchen, in service, in housekeeping or at the front office.',
     'hero.cta': 'Send an email', 'hero.cv': 'Download my CV',
     'hero.cap': 'My competition dish, Dutch championship 2024',
 
@@ -79,8 +79,8 @@ window.I18N = {
     'weg.4.p': 'Cakes, macarons and petits fours at the pastry shop Beyond. At school I developed hospitality concepts and backed my advice with figures. Study trip to Antwerp to see hospitality at the highest level.',
     'weg.5.j': '2026, year 3', 'weg.5.h': 'Manager in the school hotel',
     'weg.5.p': 'My own shifts with a plan, a team and real guests: restaurant, breakfast, banqueting and housekeeping.',
-    'weg.6.j': '2027, internship', 'weg.6.h': 'A hotel in Austria',
-    'weg.6.p': 'From 8 February to 19 June, 722 hours. <a href="#stage">Maybe yours?</a>',
+    'weg.6.j': '2027, internship', 'weg.6.h': 'My internship',
+    'weg.6.p': 'From 8 February to 19 June, 722 hours. <a href="#stage">Maybe with you?</a>',
 
     'gal.h': 'The proof is on the plate',
     'gal.1': 'Eight plates, one standard: serving in series', 'gal.2': 'Meringue cake, pastry', 'gal.3': 'Cheesecake petits fours',
@@ -95,11 +95,11 @@ window.I18N = {
     'proj.3.h': 'Festifood, sustainable advice',
     'proj.3.p': 'From a SWOT analysis to concrete sustainable improvements, with a cost estimate. An analysis only becomes advice when the numbers add up.',
 
-    'stage.h': 'Let me grow in your hotel',
+    'stage.h': 'Let me grow in your team',
     'stage.r1': 'Period', 'stage.v1': '8 February – 19 June 2027',
     'stage.r2': 'Hours', 'stage.v2': '722 hours, 19 weeks × 38 hours',
     'stage.r3': 'Department', 'stage.v3': 'Kitchen, service, housekeeping or front office',
-    'stage.r4': 'Where', 'stage.v4': 'A hotel in Austria',
+    'stage.r4': 'Where', 'stage.v4': 'A hotel or restaurant, in the Netherlands or abroad',
     'stage.wat': 'What you get with me',
     'stage.w1': 'Six years in hospitality: no beginner',
     'stage.w2': 'A hard worker who keeps the mood good',
@@ -115,7 +115,7 @@ window.I18N = {
     'nav.over': 'Über mich', 'nav.afd': 'Abteilungen', 'nav.weg': 'Mein Weg', 'nav.keuken': 'Aus meiner Küche', 'nav.proj': 'Projekte', 'nav.stage': 'Praktikum 2027',
 
     'hero.kampioen': 'Niederländischer Meister im Kochen, vmbo 2024',
-    'hero.sub': 'Allrounder in der Gastronomie aus Eindhoven. Ich suche ein Hotelpraktikum in Österreich, vom 8. Februar bis 19. Juni 2027: in der Küche, im Service, im Housekeeping oder an der Rezeption.',
+    'hero.sub': 'Allrounder in der Gastronomie aus Eindhoven. Ich suche ein Praktikum in einem Hotel oder Restaurant, vom 8. Februar bis 19. Juni 2027: in der Küche, im Service, im Housekeeping oder an der Rezeption.',
     'hero.cta': 'E-Mail schreiben', 'hero.cv': 'Lebenslauf herunterladen',
     'hero.cap': 'Mein Wettbewerbsgericht, niederländische Meisterschaft 2024',
 
@@ -172,8 +172,8 @@ window.I18N = {
     'weg.4.p': 'Torten, Macarons und Petits Fours in der Patisserie Beyond. In der Schule Gastronomiekonzepte entwickelt und Empfehlungen mit Zahlen belegt. Studienreise nach Antwerpen, um Gastfreundschaft auf höchstem Niveau zu sehen.',
     'weg.5.j': '2026, 3. Lehrjahr', 'weg.5.h': 'Manager im Schulhotel',
     'weg.5.p': 'Eigene Schichten mit Ablaufplan, Team und echten Gästen: Restaurant, Frühstück, Bankett und Housekeeping.',
-    'weg.6.j': '2027, Praktikum', 'weg.6.h': 'Ein Hotel in Österreich',
-    'weg.6.p': 'Vom 8. Februar bis 19. Juni, 722 Stunden. <a href="#stage">Vielleicht Ihres?</a>',
+    'weg.6.j': '2027, Praktikum', 'weg.6.h': 'Mein Praktikum',
+    'weg.6.p': 'Vom 8. Februar bis 19. Juni, 722 Stunden. <a href="#stage">Vielleicht bei Ihnen?</a>',
 
     'gal.h': 'Der Beweis liegt auf dem Teller',
     'gal.1': 'Acht Teller, eine Qualität: Anrichten in Serie', 'gal.2': 'Baisertorte, Patisserie', 'gal.3': 'Cheesecake-Petits-Fours',
@@ -188,11 +188,11 @@ window.I18N = {
     'proj.3.h': 'Festifood, nachhaltige Beratung',
     'proj.3.p': 'Von der SWOT-Analyse zu konkreten nachhaltigen Verbesserungen, mit einer Kostenschätzung. Eine Analyse wird erst zur Empfehlung, wenn die Zahlen stimmen.',
 
-    'stage.h': 'Praktikum 2027 in Ihrem Hotel',
+    'stage.h': 'Praktikum 2027 in Ihrem Betrieb',
     'stage.r1': 'Zeitraum', 'stage.v1': '8. Februar – 19. Juni 2027',
     'stage.r2': 'Stunden', 'stage.v2': '722 Stunden, 19 Wochen × 38 Stunden',
     'stage.r3': 'Abteilung', 'stage.v3': 'Küche, Service, Housekeeping oder Rezeption',
-    'stage.r4': 'Wo', 'stage.v4': 'Ein Hotel in Österreich',
+    'stage.r4': 'Wo', 'stage.v4': 'Ein Hotel oder Restaurant, in den Niederlanden oder im Ausland',
     'stage.wat': 'Was Sie mit mir bekommen',
     'stage.w1': 'Sechs Jahre Gastronomie: kein Anfänger',
     'stage.w2': 'Ein fleißiger Mitarbeiter, der für gute Stimmung sorgt',
