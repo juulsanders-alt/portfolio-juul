@@ -4,17 +4,17 @@ window.I18N = {
     nl: {
       title: 'Juul Sanders — horeca-allrounder, hotelstage Oostenrijk 2027',
       desc: 'Juul Sanders, 19, Nederlands kampioen koken (vmbo 2024). Zoekt een hotelstage in Oostenrijk van 8 februari tot 19 juni 2027: keuken, bediening, housekeeping of front office.',
-      subject: { keuken: 'Stage 2027 – keuken', bediening: 'Stage 2027 – bediening', housekeeping: 'Stage 2027 – housekeeping', frontoffice: 'Stage 2027 – front office' }
+      subject: { none: 'Stage 2027', keuken: 'Stage 2027 – keuken', bediening: 'Stage 2027 – bediening', housekeeping: 'Stage 2027 – housekeeping', frontoffice: 'Stage 2027 – front office' }
     },
     en: {
       title: 'Juul Sanders — hospitality all-rounder, hotel internship Austria 2027',
       desc: 'Juul Sanders, 19, Dutch national cooking champion (vmbo 2024). Looking for a hotel internship in Austria from 8 February to 19 June 2027: kitchen, service, housekeeping or front office.',
-      subject: { keuken: 'Internship 2027 – kitchen', bediening: 'Internship 2027 – service', housekeeping: 'Internship 2027 – housekeeping', frontoffice: 'Internship 2027 – front office' }
+      subject: { none: 'Internship 2027', keuken: 'Internship 2027 – kitchen', bediening: 'Internship 2027 – service', housekeeping: 'Internship 2027 – housekeeping', frontoffice: 'Internship 2027 – front office' }
     },
     de: {
       title: 'Juul Sanders — Allrounder in der Gastronomie, Hotelpraktikum Österreich 2027',
       desc: 'Juul Sanders, 19, niederländischer Meister im Kochen (vmbo 2024). Sucht ein Hotelpraktikum in Österreich vom 8. Februar bis 19. Juni 2027: Küche, Service, Housekeeping oder Rezeption.',
-      subject: { keuken: 'Praktikum 2027 – Küche', bediening: 'Praktikum 2027 – Service', housekeeping: 'Praktikum 2027 – Housekeeping', frontoffice: 'Praktikum 2027 – Rezeption' }
+      subject: { none: 'Praktikum 2027', keuken: 'Praktikum 2027 – Küche', bediening: 'Praktikum 2027 – Service', housekeeping: 'Praktikum 2027 – Housekeeping', frontoffice: 'Praktikum 2027 – Rezeption' }
     }
   },
 
@@ -101,7 +101,7 @@ window.I18N = {
     'stage.r3': 'Department', 'stage.v3': 'Kitchen, service, housekeeping or front office',
     'stage.r4': 'Where', 'stage.v4': 'A hotel in Austria',
     'stage.wat': 'What you get with me',
-    'stage.w1': 'Six years in hospitality: no beginner, in any department',
+    'stage.w1': 'Six years in hospitality: no beginner',
     'stage.w2': 'A hard worker who keeps the mood good',
     'stage.w3': 'Eager to learn: I ask, listen and follow through',
     'stage.w4': 'Experience as a manager with a team and a shift plan',
@@ -194,7 +194,7 @@ window.I18N = {
     'stage.r3': 'Abteilung', 'stage.v3': 'Küche, Service, Housekeeping oder Rezeption',
     'stage.r4': 'Wo', 'stage.v4': 'Ein Hotel in Österreich',
     'stage.wat': 'Was Sie mit mir bekommen',
-    'stage.w1': 'Sechs Jahre Gastronomie: kein Anfänger, in jeder Abteilung',
+    'stage.w1': 'Sechs Jahre Gastronomie: kein Anfänger',
     'stage.w2': 'Ein fleißiger Mitarbeiter, der für gute Stimmung sorgt',
     'stage.w3': 'Lernbereit: ich frage, höre zu und bleibe dran',
     'stage.w4': 'Erfahrung als Manager mit Team und Ablaufplan',

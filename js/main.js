@@ -99,7 +99,8 @@
   DICT.nl = {};
   nodes.forEach((n) => { DICT.nl[n.dataset.i] = n.innerHTML; });
   let lang = "nl";
-  let dept = store.get("dept") || "keuken";
+  // onderwerp blijft neutraal tot de bezoeker zelf een afdeling kiest
+  let dept = store.get("dept") || "none";
 
   function applyLinks() {
     const m = DICT.meta[lang] || DICT.meta.nl;
@@ -136,10 +137,10 @@
   /* ---------- de afdelingskeuze ---------- */
   const panelen = document.querySelector(".afd-panelen");
   function setDept(d, bewaar) {
-    if (!document.querySelector(`[data-panel="${d}"]`)) d = "keuken";
-    dept = d;
-    document.querySelectorAll("[data-dept]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.dept === d)));
-    document.querySelectorAll("[data-panel]").forEach((p) => p.classList.toggle("is-open", p.dataset.panel === d));
+    const toon = document.querySelector(`[data-panel="${d}"]`) ? d : "keuken";
+    dept = toon === d ? d : "none";
+    document.querySelectorAll("[data-dept]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.dept === toon)));
+    document.querySelectorAll("[data-panel]").forEach((p) => p.classList.toggle("is-open", p.dataset.panel === toon));
     applyLinks();
     if (bewaar) store.set("dept", d);
   }
