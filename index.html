@@ -3,308 +3,340 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Juul Sanders — Kok in opleiding · Winnaar NK Koken</title>
-  <meta name="description" content="Portfolio van Juul Sanders: winnaar NK Koken (VMBO 2024), kok in opleiding (HOM, De Rooi Pannen). Zoekt keukenstage feb–jun 2027 — koude keuken & patisserie.">
-  <meta property="og:title" content="Juul Sanders — Kok in opleiding · Winnaar NK Koken">
-  <meta property="og:description" content="Winnaar NK Koken (VMBO 2024). Zoekt keukenstage feb–jun 2027 — koude keuken & patisserie, regio Eindhoven.">
+  <title>Juul Sanders — horeca-allrounder, hotelstage Oostenrijk 2027</title>
+  <meta name="description" content="Juul Sanders, 19, Nederlands kampioen koken (vmbo 2024). Zoekt een hotelstage in Oostenrijk van 8 februari tot 19 juni 2027: keuken, bediening, housekeeping of front office.">
+  <meta property="og:title" content="Juul Sanders — horeca-allrounder, hotelstage Oostenrijk 2027">
+  <meta property="og:description" content="Nederlands kampioen koken (vmbo 2024). Zoekt een hotelstage in Oostenrijk, 8 feb – 19 jun 2027, 722 uur: keuken, bediening, housekeeping of front office.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%A8%E2%80%8D%F0%9F%8D%B3%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230d221d'/%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-size='58' font-weight='700' text-anchor='middle' fill='%23e0b578'%3EJS%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=allround1">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-  <div class="progress-bar" id="progressBar"></div>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
 
-  <nav class="nav" id="nav">
+  <nav class="nav" id="nav" aria-label="Hoofdmenu">
     <a href="#top" class="nav-logo">Juul <span>Sanders</span></a>
     <div class="nav-links">
-      <a href="#over">Over mij</a>
-      <a href="#kwaliteiten">Wat ik kan</a>
-      <a href="#weg">Mijn weg</a>
-      <a href="#keuken">Uit mijn keuken</a>
-      <a href="#projecten">Projecten</a>
-      <a href="#stage" class="nav-cta">Stage 2027</a>
+      <a href="#over" data-i="nav.over">Over mij</a>
+      <a href="#afdelingen" data-i="nav.afd">Afdelingen</a>
+      <a href="#weg" data-i="nav.weg">Mijn weg</a>
+      <a href="#keuken" data-i="nav.keuken">Uit mijn keuken</a>
+      <a href="#projecten" data-i="nav.proj">Projecten</a>
+      <a href="#stage" class="nav-cta" data-i="nav.stage">Stage 2027</a>
+    </div>
+    <div class="lang" role="group" aria-label="Taal / Language / Sprache">
+      <button type="button" data-lang="nl" aria-pressed="true">NL</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="de" aria-pressed="false">DE</button>
     </div>
   </nav>
 
   <!-- ================= HERO ================= -->
   <header class="hero" id="top">
-    <div class="hero-deco deco-1" data-parallax="0.25"></div>
-    <div class="hero-deco deco-2" data-parallax="0.45"></div>
-    <div class="hero-deco deco-3" data-parallax="0.15"></div>
-    <div class="hero-inner">
-      <p class="hero-eyebrow reveal">Kok in opleiding · Horeca Ondernemer Manager</p>
-      <h1 class="hero-title">
-        <span class="reveal d1">Juul</span>
-        <span class="reveal d2 accent">Sanders</span>
-      </h1>
-      <div class="hero-badge reveal d2">🏆 Winnaar NK Koken — 1e plaats (VMBO, 2024)</div>
-      <p class="hero-sub reveal d3">„Koken is iets waar ik energie van krijg — ik vind het leuk om met
-      <em>smaken, technieken en presentatie</em> bezig te zijn."</p>
-      <div class="hero-actions reveal d4">
-        <a href="#stage" class="btn btn-primary">Ik zoek een keukenstage</a>
-        <a href="#over" class="btn btn-ghost">Leer mij kennen</a>
+    <div class="container hero-grid">
+      <div class="hero-tekst">
+        <h1 class="hero-title">
+          <span class="reveal">Juul</span>
+          <span class="reveal d1 accent">Sanders</span>
+        </h1>
+        <p class="hero-titel2 reveal d2" data-i="hero.kampioen">Nederlands kampioen koken, vmbo 2024</p>
+        <p class="hero-sub reveal d2" data-i="hero.sub">Horeca-allrounder uit Eindhoven. Ik zoek een hotelstage in Oostenrijk, van 8 februari tot 19 juni 2027: in de keuken, de bediening, housekeeping of op de front office.</p>
+        <div class="hero-actions reveal d3">
+          <a href="mailto:juulsanders@hotmail.com?subject=Stage%202027" class="btn btn-primary" data-mail data-i="hero.cta">Stuur een e-mail</a>
+          <a href="cv/juul-sanders-cv-nl.pdf" class="btn btn-ghost" data-cv data-i="hero.cv">Download mijn cv</a>
+        </div>
       </div>
+      <!-- FOTO VAN JUUL: vervang hier src en alt door je eigen foto (staand, bv. img/juul-aan-het-werk.jpg) -->
+      <figure class="hero-foto reveal d2">
+        <div class="hero-foto-frame" data-parallax="-0.06">
+          <img src="img/nk-wedstrijdgerecht.webp" width="1200" height="1600" alt="Wedstrijdgerecht van Juul bij het NK Koken" fetchpriority="high">
+        </div>
+        <figcaption data-i="hero.cap">Mijn wedstrijdgerecht, NK Koken 2024</figcaption>
+      </figure>
     </div>
-    <a href="#over" class="scroll-hint" aria-label="Scroll naar beneden">
-      <span></span>
-    </a>
+    <a href="#over" class="scroll-hint" aria-label="Scroll naar beneden"><span></span></a>
   </header>
 
+  <main>
   <!-- ================= OVER MIJ ================= -->
   <section class="section section-light" id="over">
     <div class="container">
-      <p class="section-eyebrow reveal">Over mij</p>
-      <h2 class="section-title reveal d1">Vriendelijk. Serieus als het moet.<br><span class="accent">Met humor.</span></h2>
+      <h2 class="section-title reveal" data-i="over.h">Vriendelijk, serieus, met humor</h2>
       <div class="over-grid">
-        <div class="over-tekst reveal d2">
-          <p>Ik ben Juul, 18 jaar, en ik sta het liefst in de keuken. Naast mijn opleiding
-          <strong>Horeca Ondernemer Manager</strong> aan De Rooi Pannen in Eindhoven werk ik als
-          <strong>kok bij restaurant dn Kleine Dommel</strong> — dus wat ik op school leer, breng ik
-          elke week in een echte keuken in de praktijk.</p>
-          <p>Mijn doel: doorgroeien tot <strong>chef-kok</strong>, en ooit een eigen zaak. Voor nu wil ik
-          vooral hard werken, veel leren en het beste uit mezelf halen — vooral in de
-          <strong>koude keuken en de patisserie</strong>, daar gaat mijn hart sneller van kloppen.</p>
+        <div class="over-tekst">
+          <p class="lead reveal d1" data-i="over.p1">Ik ben Juul, negentien, en sinds mijn dertiende werk ik in d’n Kleine Dommel in Nuenen, het restaurant van mijn vader. Een kindvriendelijke zaak met een volle kaart en pannenkoeken; op een drukke dag gaan er <strong>400 couverts</strong> de deur uit.</p>
+          <p class="reveal d2" data-i="over.p2">Ik sta er in de keuken, help in de bediening en heb er sinds dit jaar een leidinggevende rol. In 2024 werd ik Nederlands kampioen koken voor het vmbo, en in mijn tweede jaar liep ik stage bij patisserie Beyond.</p>
+          <p class="reveal d3" data-i="over.p3">Nu zit ik in het derde jaar van Horeca Ondernemer/Manager aan De Rooi Pannen in Eindhoven en draai ik als manager diensten in het schoolhotel. Mijn doel is een eigen zaak. Daarvoor wil ik alle kanten van een hotel kennen, van de pass tot de receptie. <strong>Ik werk hard, ik vraag door en ik houd de sfeer goed.</strong></p>
         </div>
-        <div class="over-foto reveal d3">
-          <div class="foto-frame">
-            <div class="foto-monogram">JS</div>
-            <p class="foto-hint">Hier komt binnenkort een foto<br>van Juul aan het werk</p>
-          </div>
-        </div>
+        <!-- FOTO VAN JUUL: vervang hier src en alt door een foto van jezelf aan het werk (staand) -->
+        <figure class="over-foto reveal d2">
+          <img src="img/burrata-serie.webp" width="912" height="1408" alt="Acht identiek opgemaakte borden burrata met erwtencrème op de pass" loading="lazy">
+          <figcaption data-i="over.cap">Acht borden, één kwaliteit: de pass in d’n Kleine Dommel</figcaption>
+        </figure>
       </div>
-      <div class="stats reveal d3">
-        <div class="stat"><span class="stat-num" data-count="18">0</span><span class="stat-label">jaar oud</span></div>
-        <div class="stat"><span class="stat-num" data-count="500">0</span><span class="stat-label">gasten — grootste eventproject</span></div>
-        <div class="stat"><span class="stat-num" data-count="722">0</span><span class="stat-label">stage-uren beschikbaar in 2027</span></div>
+      <div class="stats">
+        <div class="stat reveal d1"><span class="stat-num" data-count="6">6</span><span class="stat-label" data-i="stat.1">jaar in de horeca</span></div>
+        <div class="stat reveal d2"><span class="stat-num" data-count="400">400</span><span class="stat-label" data-i="stat.2">couverts op een drukke dag</span></div>
+        <div class="stat reveal d3"><span class="stat-num" data-count="722">722</span><span class="stat-label" data-i="stat.3">stage-uren in 2027, 19 weken × 38 uur</span></div>
       </div>
     </div>
   </section>
 
-  <!-- ================= KWALITEITEN ================= -->
-  <section class="section section-dark" id="kwaliteiten">
+  <!-- ================= AFDELINGEN (de keuze) ================= -->
+  <section class="section section-dark" id="afdelingen">
     <div class="container">
-      <p class="section-eyebrow reveal">Wat ik kan</p>
-      <h2 class="section-title reveal d1">Waar je mij voor belt</h2>
-      <div class="cards">
-        <div class="card reveal d1">
-          <div class="card-icon">🔪</div>
-          <h3>Koken</h3>
-          <p>Winnaar NK Koken (VMBO 2024) en dagelijks in de praktijk als kok. Sterk in mise-en-place
-          en kwaliteit; favoriete posten: koude keuken en dessert.</p>
-        </div>
-        <div class="card reveal d2">
-          <div class="card-icon">🔥</div>
-          <h3>Hard werken</h3>
-          <p>Ook als het spitsuur is. Collega's kunnen op me rekenen — ik sta er, elke dienst.</p>
-        </div>
-        <div class="card reveal d3">
-          <div class="card-icon">🤝</div>
-          <h3>Samenwerken &amp; sfeer</h3>
-          <p>Ik maak een team beter én gezelliger. Luisteren, meedenken en aanpakken.</p>
-        </div>
-        <div class="card reveal d4">
-          <div class="card-icon">📚</div>
-          <h3>Leergierig</h3>
-          <p>Ik stel vragen, vraag om feedback en wil elke week iets beter zijn dan de vorige.</p>
-        </div>
+      <div class="afd-kop">
+        <h2 class="section-title reveal" data-i="afd.h">Eén stagiair, vier afdelingen</h2>
+        <p class="afd-intro reveal d1" data-i="afd.intro">Voor welke afdeling zoek je iemand? Kies er een en zie wat ik meebreng. Je e-mail krijgt meteen het goede onderwerp.</p>
       </div>
-      <div class="eerlijk reveal d3">
-        <p><strong>En eerlijk is eerlijk:</strong> plannen en presenteren zijn mijn groeipunten.
-        Daar werk ik bewust aan — met weekplanningen en door vaker voor een groep te staan.
-        Groei zie je pas als je weet waar je vandaan komt.</p>
+      <div class="afd-knoppen reveal d2" role="group" aria-label="Kies een afdeling">
+        <button type="button" data-dept="keuken" aria-pressed="true" data-i="afd.b1">Keuken</button>
+        <button type="button" data-dept="bediening" aria-pressed="false" data-i="afd.b2">Bediening</button>
+        <button type="button" data-dept="housekeeping" aria-pressed="false" data-i="afd.b3">Housekeeping</button>
+        <button type="button" data-dept="frontoffice" aria-pressed="false" data-i="afd.b4">Front office</button>
+      </div>
+
+      <div class="afd-panelen reveal d3">
+        <article class="afd-paneel" data-panel="keuken">
+          <div class="afd-lijst">
+            <h3 data-i="afd.k.h">Keuken</h3>
+            <p class="afd-lead" data-i="afd.k.lead">Mijn vak sinds mijn dertiende.</p>
+            <ul>
+              <li><span data-i="afd.k.1">Mise-en-place en uitgifte tot 400 couverts</span><small>d’n Kleine Dommel</small></li>
+              <li><span data-i="afd.k.2">Warme en koude keuken, zes jaar</span><small data-i="afd.k.2v">2020 tot nu</small></li>
+              <li><span data-i="afd.k.3">Driegangenmenu op tijd, onder druk</span><small data-i="afd.k.3v">NK Koken 2024</small></li>
+              <li><span data-i="afd.k.4">Taarten, macarons en petits fours</span><small data-i="afd.k.4v">stage Beyond</small></li>
+              <li><span data-i="afd.k.5">Werken volgens de hygiënecode</span><small>HACCP</small></li>
+            </ul>
+          </div>
+          <figure class="afd-beeld">
+            <img src="img/vis-beurre-blanc.webp" width="1200" height="1312" alt="Kabeljauw met pommes mousseline en beurre blanc" loading="lazy">
+            <figcaption data-i="afd.k.cap">Kabeljauw, pommes mousseline, beurre blanc</figcaption>
+          </figure>
+        </article>
+
+        <article class="afd-paneel" data-panel="bediening">
+          <div class="afd-lijst">
+            <h3 data-i="afd.b.h">Bediening</h3>
+            <p class="afd-lead" data-i="afd.b.lead">Gasten blij maken, ook als het vol zit.</p>
+            <ul>
+              <li><span data-i="afd.b.1">Bediening en gastcontact</span><small>d’n Kleine Dommel</small></li>
+              <li><span data-i="afd.b.2">Reserveringen en tafelplan</span><small>Zenchef</small></li>
+              <li><span data-i="afd.b.3">Ontbijtservice en banqueting</span><small data-i="afd.v.school">schoolhotel</small></li>
+              <li><span data-i="afd.b.4">Alcohol schenken, met diploma</span><small data-i="afd.b.4v">Sociale Hygiëne</small></li>
+              <li><span data-i="afd.b.5">Engels aan tafel, Duits in opbouw</span><small data-i="afd.v.talen">talen</small></li>
+            </ul>
+          </div>
+          <figure class="afd-beeld">
+            <img src="img/borrelplank.webp" width="1080" height="1600" alt="Rijk gevulde borrelplank met focaccia, dips en fruit" loading="lazy">
+            <figcaption data-i="afd.b.cap">Borrelplank voor een groep in het schoolhotel</figcaption>
+          </figure>
+        </article>
+
+        <article class="afd-paneel" data-panel="housekeeping">
+          <div class="afd-lijst">
+            <h3 data-i="afd.h.h">Housekeeping</h3>
+            <p class="afd-lead" data-i="afd.h.lead">Een kamer is pas klaar als alles klopt.</p>
+            <ul>
+              <li><span data-i="afd.h.1">Meegedraaid op housekeeping</span><small data-i="afd.v.school2">schoolhotel De Rooi Pannen</small></li>
+              <li><span data-i="afd.h.2">Een team aansturen met een draaiboek</span><small data-i="afd.h.2v">manager, leerjaar 3</small></li>
+              <li><span data-i="afd.h.3">Oog voor detail en hygiëne</span><small>HACCP</small></li>
+              <li><span data-i="afd.h.4">Werken met lijsten, tijden en controles</span><small data-i="afd.h.4v">draaiboek</small></li>
+            </ul>
+          </div>
+          <div class="afd-veld" aria-hidden="true">
+            <p data-i="afd.h.veld">Schoon.<br>Strak.<br>Op tijd.</p>
+          </div>
+        </article>
+
+        <article class="afd-paneel" data-panel="frontoffice">
+          <div class="afd-lijst">
+            <h3 data-i="afd.f.h">Front office</h3>
+            <p class="afd-lead" data-i="afd.f.lead">Hier wil ik het vak leren. Dit neem ik al mee:</p>
+            <ul>
+              <li><span data-i="afd.f.1">Gasten ontvangen en verder helpen</span><small>d’n Kleine Dommel</small></li>
+              <li><span data-i="afd.f.2">Werken met een reserveringssysteem</span><small>Zenchef</small></li>
+              <li><span data-i="afd.f.3">Nederlands, Engels en Duits</span><small data-i="afd.v.talen2">talen</small></li>
+              <li><span data-i="afd.f.4">Rust en een glimlach als het druk is</span><small data-i="afd.f.4v">400 couverts</small></li>
+            </ul>
+          </div>
+          <div class="afd-veld afd-veld-groet" aria-hidden="true">
+            <p>Grüß Gott.<br>Welcome.<br>Welkom.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="eerlijk reveal">
+        <p data-i="afd.eerlijk"><strong>En eerlijk is eerlijk:</strong> plannen en presenteren zijn mijn groeipunten. Daar werk ik bewust aan, met weekplanningen en door vaker voor een groep te staan. Als manager in het schoolhotel oefen ik dat elke week.</p>
       </div>
     </div>
   </section>
 
   <!-- ================= MIJN WEG ================= -->
   <section class="section section-light" id="weg">
-    <div class="container">
-      <p class="section-eyebrow reveal">Mijn weg</p>
-      <h2 class="section-title reveal d1">Van eerste dienst naar <span class="accent">eigen brigade</span></h2>
-      <div class="timeline">
-        <div class="tl-item reveal">
-          <div class="tl-dot tl-dot-goud"></div>
-          <div class="tl-content">
-            <span class="tl-jaar">2024 · NK Koken</span>
-            <h3>🏆 Nederlands kampioen koken (VMBO)</h3>
-            <p><strong>1e plaats</strong> bij de Nederlandse Kampioenschappen koken. Onder wedstrijddruk
-            een gerecht op niveau neerzetten — daar wist ik het zeker: de keuken is mijn toekomst.</p>
-            <img class="tl-foto" src="img/nk-prijzentafel.jpg" alt="Prijzentafel van de Nederlandse Kampioenschappen koken" loading="lazy">
-          </div>
-        </div>
-        <div class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-content">
-            <span class="tl-jaar">Leerjaar 1 · HOM</span>
-            <h3>De basis — en de keuze voor de keuken</h3>
-            <p>Alle kanten van de horeca geproefd: keuken, restaurant, hotel. Conclusie: de keuken is
-            mijn plek. Meer initiatief leren nemen en actief anderen leren helpen.</p>
-          </div>
-        </div>
-        <div class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-content">
-            <span class="tl-jaar">Bijbaan → leerbedrijf</span>
-            <h3>Kok bij dn Kleine Dommel</h3>
-            <p>Echte diensten, echte gasten, echte drukte. Verantwoordelijk voor kwaliteit en
-            mise-en-place.</p>
-          </div>
-        </div>
-        <div class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-content">
-            <span class="tl-jaar">Leerjaar 2 · HOM</span>
-            <h3>Van uitvoeren naar bedenken</h3>
-            <p>Horecaconcepten ontwikkeld en advies onderbouwd met analyses en cijfers. Studietrip
-            Antwerpen: gastvrijheid en storytelling op topniveau bekeken. Bijna alle examens in één
-            keer gehaald.</p>
-          </div>
-        </div>
-        <div class="tl-item reveal">
-          <div class="tl-dot tl-dot-accent"></div>
-          <div class="tl-content">
-            <span class="tl-jaar">2026 – 2027 · Leerjaar 3</span>
-            <h3>Manager in het schoolhotel + stage</h3>
-            <p>Als VTMO-manager draai ik mijn eigen diensten in het schoolhotel van De Rooi Pannen —
-            met draaiboek, team en gasten. En vanaf <strong>8 februari 2027</strong>: stage in een
-            professionele keuken. <a href="#stage">Die van jou?</a></p>
-          </div>
-        </div>
-      </div>
+    <div class="container weg-grid">
+      <h2 class="section-title reveal" data-i="weg.h">Mijn weg in de horeca</h2>
+      <ol class="timeline">
+        <li class="tl-item reveal">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <p class="tl-jaar" data-i="weg.1.j">2020, d’n Kleine Dommel</p>
+          <h3 data-i="weg.1.h">Eerste diensten bij mijn vader</h3>
+          <p data-i="weg.1.p">Op mijn dertiende begonnen met mise-en-place. Inmiddels sta ik op elke post, help ik in de bediening en heb ik een leidinggevende rol.</p>
+        </li>
+        <li class="tl-item reveal">
+          <span class="tl-dot tl-dot-goud" aria-hidden="true"></span>
+          <p class="tl-jaar" data-i="weg.2.j">2024, NK Koken</p>
+          <h3 data-i="weg.2.h">Nederlands kampioen koken (vmbo)</h3>
+          <p data-i="weg.2.p">Eerste plaats met een driegangenmenu, op tijd en voor een jury. Toen wist ik het zeker: de horeca is mijn vak.</p>
+          <img class="tl-foto" src="img/nk-prijzentafel.webp" width="739" height="976" alt="Prijzentafel van het NK Koken met bekers, medailles en rood-wit-blauwe linten" loading="lazy">
+        </li>
+        <li class="tl-item reveal">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <p class="tl-jaar" data-i="weg.3.j">Leerjaar 1, HOM</p>
+          <h3 data-i="weg.3.h">Alle kanten van de horeca</h3>
+          <p data-i="weg.3.p">Keuken, restaurant en hotel geproefd. Ik leerde initiatief nemen en anderen actief helpen.</p>
+        </li>
+        <li class="tl-item reveal">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <p class="tl-jaar" data-i="weg.4.j">Leerjaar 2, HOM</p>
+          <h3 data-i="weg.4.h">Stage bij Beyond en eigen concepten</h3>
+          <p data-i="weg.4.p">Taarten, macarons en petits fours bij patisserie Beyond. Op school horecaconcepten bedacht en advies onderbouwd met cijfers. Studiereis naar Antwerpen voor gastvrijheid op topniveau.</p>
+        </li>
+        <li class="tl-item reveal">
+          <span class="tl-dot" aria-hidden="true"></span>
+          <p class="tl-jaar" data-i="weg.5.j">2026, leerjaar 3</p>
+          <h3 data-i="weg.5.h">Manager in het schoolhotel</h3>
+          <p data-i="weg.5.p">Eigen diensten met draaiboek, team en echte gasten: restaurant, ontbijt, banqueting en housekeeping.</p>
+        </li>
+        <li class="tl-item reveal">
+          <span class="tl-dot tl-dot-accent" aria-hidden="true"></span>
+          <p class="tl-jaar" data-i="weg.6.j">2027, stage</p>
+          <h3 data-i="weg.6.h">Een hotel in Oostenrijk</h3>
+          <p data-i="weg.6.p">Van 8 februari tot 19 juni, 722 uur. <a href="#stage">Misschien het jouwe?</a></p>
+        </li>
+      </ol>
     </div>
   </section>
 
   <!-- ================= UIT MIJN KEUKEN ================= -->
-  <section class="section section-light" id="keuken">
+  <section class="section section-dark" id="keuken">
     <div class="container">
-      <p class="section-eyebrow reveal">Uit mijn keuken</p>
-      <h2 class="section-title reveal d1">Het bewijs staat <span class="accent">op het bord</span></h2>
+      <h2 class="section-title reveal" data-i="gal.h">Het bewijs staat op het bord</h2>
       <div class="galerij">
+        <figure class="galerij-item breed reveal">
+          <div class="wrap"><img src="img/burrata-serie.webp" width="912" height="1408" alt="Acht identiek opgemaakte borden burrata met erwtencrème" loading="lazy"></div>
+          <figcaption data-i="gal.1">Acht borden, één kwaliteit: uitgifte in serie</figcaption>
+        </figure>
+        <figure class="galerij-item reveal d1">
+          <div class="wrap"><img src="img/schuimtaart.webp" width="1200" height="1312" alt="Grote schuimtaart met chocolade, karamel en munt" loading="lazy"></div>
+          <figcaption data-i="gal.2">Schuimtaart, patisserie</figcaption>
+        </figure>
+        <figure class="galerij-item reveal">
+          <div class="wrap"><img src="img/cheesecake.webp" width="1200" height="1536" alt="Petitfours van cheesecake met slagroombloemen" loading="lazy"></div>
+          <figcaption data-i="gal.3">Cheesecake-petitfours</figcaption>
+        </figure>
+        <figure class="galerij-item reveal d1">
+          <div class="wrap"><img src="img/panna-cotta.webp" width="1200" height="1280" alt="Panna cotta met aardbei, appel en gekaramelliseerde noten" loading="lazy"></div>
+          <figcaption data-i="gal.4">Panna cotta met aardbei</figcaption>
+        </figure>
+        <figure class="galerij-item reveal d2">
+          <div class="wrap"><img src="img/bavarois-goudsbloem.webp" width="1200" height="1216" alt="Bavarois met goudsbloem, crumble en karamelsaus" loading="lazy"></div>
+          <figcaption data-i="gal.5">Bavarois met goudsbloem</figcaption>
+        </figure>
+        <figure class="galerij-item breed reveal">
+          <div class="wrap"><img src="img/borrelplank.webp" width="1080" height="1600" alt="Rijk gevulde borrelplank met focaccia, dips en fruit" loading="lazy"></div>
+          <figcaption data-i="gal.6">Borrelplank, banqueting</figcaption>
+        </figure>
+        <figure class="galerij-item reveal d1">
+          <div class="wrap"><img src="img/meringue-dessert.webp" width="739" height="1200" alt="Gebrand meringue-dessert met ijs en witte chocolade" loading="lazy"></div>
+          <figcaption data-i="gal.7">Gebrande meringue</figcaption>
+        </figure>
+        <figure class="galerij-item reveal">
+          <div class="wrap"><img src="img/vis-beurre-blanc.webp" width="1200" height="1312" alt="Kabeljauw met pommes mousseline en botersaus" loading="lazy"></div>
+          <figcaption data-i="gal.8">Kabeljauw met beurre blanc</figcaption>
+        </figure>
         <figure class="galerij-item breed reveal d1">
-          <img src="img/nk-wedstrijdgerecht.jpg" alt="Wedstrijdgerecht van Juul bij de kookwedstrijd van De Rooi Pannen" loading="lazy">
-          <figcaption>🏆 Mijn wedstrijdgerecht — kookwedstrijd (De Rooi Pannen)</figcaption>
-        </figure>
-        <figure class="galerij-item reveal d2">
-          <img src="img/schuimtaart.jpg" alt="Grote schuimtaart met chocolade, karamel en munt" loading="lazy">
-          <figcaption>Schuimtaart — patisserie</figcaption>
-        </figure>
-        <figure class="galerij-item reveal d1">
-          <img src="img/cheesecake.jpg" alt="Petitfours van cheesecake met slagroombloemen" loading="lazy">
-          <figcaption>Cheesecake-petitfours — patisserie</figcaption>
-        </figure>
-        <figure class="galerij-item reveal d2">
-          <img src="img/panna-cotta.jpg" alt="Panna cotta met aardbei, appel en gekaramelliseerde noten" loading="lazy">
-          <figcaption>Panna cotta met aardbei — dessert</figcaption>
-        </figure>
-        <figure class="galerij-item reveal d3">
-          <img src="img/bavarois-goudsbloem.jpg" alt="Bavarois met goudsbloem, crumble en karamelsaus" loading="lazy">
-          <figcaption>Bavarois met goudsbloem — dessert</figcaption>
-        </figure>
-        <figure class="galerij-item breed reveal d2">
-          <img src="img/burrata-serie.jpg" alt="Acht identiek opgemaakte borden burrata met erwtencrème" loading="lazy">
-          <figcaption>Acht borden, één kwaliteit — uitgifte in serie</figcaption>
-        </figure>
-        <figure class="galerij-item reveal d3">
-          <img src="img/meringue-dessert.jpg" alt="Gebrand merengue-dessert met ijs en witte chocolade" loading="lazy">
-          <figcaption>Gebrande meringue — dessert</figcaption>
-        </figure>
-        <figure class="galerij-item reveal d1">
-          <img src="img/vis-beurre-blanc.jpg" alt="Kabeljauw met pommes mousseline en botersaus" loading="lazy">
-          <figcaption>Kabeljauw met beurre blanc</figcaption>
-        </figure>
-        <figure class="galerij-item reveal d2">
-          <img src="img/salade-nicoise.jpg" alt="Salade niçoise met tonijn, gepocheerd ei en verse groenten" loading="lazy">
-          <figcaption>Salade niçoise — koude keuken</figcaption>
-        </figure>
-        <figure class="galerij-item reveal d3">
-          <img src="img/borrelplank.jpg" alt="Rijk gevulde borrelplank met focaccia, dips en fruit" loading="lazy">
-          <figcaption>Borrelplank — banqueting</figcaption>
+          <div class="wrap"><img src="img/salade-nicoise.webp" width="878" height="1092" alt="Salade niçoise met tonijn, gepocheerd ei en verse groenten" loading="lazy"></div>
+          <figcaption data-i="gal.9">Salade niçoise, koude keuken</figcaption>
         </figure>
       </div>
     </div>
   </section>
 
   <!-- ================= PROJECTEN ================= -->
-  <section class="section section-dark" id="projecten">
+  <section class="section section-light" id="projecten">
     <div class="container">
-      <p class="section-eyebrow reveal">Projecten</p>
-      <h2 class="section-title reveal d1">Waar ik trots op ben</h2>
-      <div class="projecten-grid">
+      <h2 class="section-title reveal" data-i="proj.h">Waar ik trots op ben</h2>
+      <div class="projecten">
+        <article class="project reveal">
+          <p class="project-kop" aria-hidden="true">B&amp;B</p>
+          <h3 data-i="proj.1.h">B&amp;B Bergerloo, bankpitch</h3>
+          <p data-i="proj.1.p">Een compleet plan voor een bed &amp; breakfast: investeringsbegroting, exploitatie en een pitch voor de bank. Mijn eerste echte ondernemersplan met echte cijfers.</p>
+        </article>
         <article class="project reveal d1">
-          <div class="project-kop kop-1"><span>B&amp;B</span></div>
-          <div class="project-body">
-            <h3>B&amp;B Bergerloo — bankpitch</h3>
-            <p>Compleet plan voor een bed &amp; breakfast: investeringsbegroting, exploitatie en een
-            pitch voor de bank. Mijn eerste échte ondernemersplan met echte cijfers.</p>
-          </div>
+          <p class="project-kop" aria-hidden="true">500</p>
+          <h3 data-i="proj.2.h">Congres voor 500 gasten</h3>
+          <p data-i="proj.2.p">Met mijn team concepten bedacht voor de ontvangst, het diner en het afscheid van een internationaal congres in de Beekse Bergen. Les: communicatie maakt het verschil.</p>
         </article>
         <article class="project reveal d2">
-          <div class="project-kop kop-2"><span>500</span></div>
-          <div class="project-body">
-            <h3>Beekse Bergen — congres voor 500 gasten</h3>
-            <p>Met mijn team concepten ontwikkeld voor ontvangst, diner en afscheid van een
-            internationaal congres. Les: communicatie maakt het verschil.</p>
-          </div>
-        </article>
-        <article class="project reveal d3">
-          <div class="project-kop kop-3"><span>SWOT</span></div>
-          <div class="project-body">
-            <h3>Festifood Circulair — duurzaam advies</h3>
-            <p>Van SWOT-analyse naar concrete duurzame verbeteringen, onderbouwd met een
-            kosteninschatting. Analyse wordt pas advies met cijfers erbij.</p>
-          </div>
-        </article>
-        <article class="project reveal d4">
-          <div class="project-kop kop-4"><span>&lt;/&gt;</span></div>
-          <div class="project-body">
-            <h3>Zero — eigen AI-assistent</h3>
-            <p>Buiten school bouw ik in Python aan mijn eigen spraakgestuurde AI-assistent. Een kok
-            die ook kan bouwen — handig voor de horeca van morgen.</p>
-          </div>
+          <p class="project-kop" aria-hidden="true">SWOT</p>
+          <h3 data-i="proj.3.h">Festifood, duurzaam advies</h3>
+          <p data-i="proj.3.p">Van SWOT-analyse naar concrete duurzame verbeteringen, met een kosteninschatting erbij. Een analyse wordt pas advies als de cijfers kloppen.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ================= STAGE CTA ================= -->
+  <!-- ================= STAGE 2027 ================= -->
   <section class="section section-cta" id="stage">
-    <div class="container cta-inner">
-      <p class="section-eyebrow reveal">Stage 2027</p>
-      <h2 class="section-title reveal d1">Ik zoek een keuken die mij<br>wil zien <span class="accent">groeien</span></h2>
-      <div class="cta-grid">
-        <div class="cta-blok reveal d2">
-          <h3>Wat ik zoek</h3>
-          <ul>
-            <li>Keukenstage: <strong>8 februari – 20 juni 2027</strong> (722 uur)</li>
-            <li>Voorkeur: <strong>koude keuken &amp; patisserie</strong></li>
-            <li>Regio Eindhoven e.o.</li>
-          </ul>
-        </div>
-        <div class="cta-blok reveal d3">
-          <h3>Wat je aan mij hebt</h3>
-          <ul>
-            <li>Werkt al als kok — geen groentje in de keuken</li>
-            <li>Harde werker die de sfeer goed houdt</li>
-            <li>Leergierig: vraagt, luistert en pakt door</li>
-          </ul>
-        </div>
+    <div class="container stage-grid">
+      <div>
+        <h2 class="section-title reveal" data-i="stage.h">Zie mij groeien in jouw hotel</h2>
+        <dl class="feiten reveal d1">
+          <div><dt data-i="stage.r1">Periode</dt><dd data-i="stage.v1">8 februari – 19 juni 2027</dd></div>
+          <div><dt data-i="stage.r2">Uren</dt><dd data-i="stage.v2">722 uur, 19 weken × 38 uur</dd></div>
+          <div><dt data-i="stage.r3">Afdeling</dt><dd data-i="stage.v3">Keuken, bediening, housekeeping of front office</dd></div>
+          <div><dt data-i="stage.r4">Waar</dt><dd data-i="stage.v4">Een hotel in Oostenrijk</dd></div>
+        </dl>
       </div>
-      <div class="cta-actie reveal d4">
-        <a class="btn btn-primary btn-groot" href="mailto:juulsanders@hotmail.com?subject=Stageplek%20keuken%202027">☕ Nodig me uit voor een kop koffie</a>
-        <p class="cta-klein">Of mail direct: <a href="mailto:juulsanders@hotmail.com">juulsanders@hotmail.com</a></p>
+      <div class="stage-rechts">
+        <h3 class="reveal" data-i="stage.wat">Wat je aan mij hebt</h3>
+        <ul class="vinkjes reveal d1">
+          <li data-i="stage.w1">Zes jaar horeca: geen groentje, op elke afdeling</li>
+          <li data-i="stage.w2">Een harde werker die de sfeer goed houdt</li>
+          <li data-i="stage.w3">Leergierig: ik vraag, luister en pak door</li>
+          <li data-i="stage.w4">Ervaring als manager met team en draaiboek</li>
+        </ul>
+        <div class="stage-knoppen reveal d2">
+          <a class="btn btn-primary btn-groot" href="mailto:juulsanders@hotmail.com?subject=Stage%202027" data-mail data-i="stage.cta">Nodig me uit voor een gesprek</a>
+          <a class="btn btn-ghost-donker" href="cv/juul-sanders-cv-nl.pdf" data-cv data-i="stage.cv">Download mijn cv (PDF)</a>
+        </div>
+        <p class="stage-mail"><span data-i="stage.of">Of mail direct:</span> <a href="mailto:juulsanders@hotmail.com">juulsanders@hotmail.com</a></p>
       </div>
     </div>
   </section>
+  </main>
 
   <footer class="footer">
-    <p>Juul Sanders · kok in opleiding · Horeca Ondernemer Manager, De Rooi Pannen Eindhoven</p>
-    <p class="footer-klein">© 2026 — met liefde gebouwd (en een snufje AI)</p>
+    <div class="container">
+      <p class="footer-naam" aria-hidden="true">Juul <span>Sanders</span></p>
+      <div class="footer-rij">
+        <p data-i="foot.wat">Horeca-allrounder · Horeca Ondernemer/Manager, De Rooi Pannen Eindhoven</p>
+        <ul>
+          <li><a href="mailto:juulsanders@hotmail.com?subject=Stage%202027" data-mail data-i="foot.l1">E-mail</a></li>
+          <li><a href="cv/juul-sanders-cv-nl.pdf" data-cv data-i="foot.l2">Cv (PDF)</a></li>
+          <li><a href="#top" data-i="foot.l3">Naar boven</a></li>
+        </ul>
+      </div>
+    </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="js/i18n.js?v=allround1"></script>
+  <script src="js/main.js?v=allround1"></script>
 </body>
 </html>
