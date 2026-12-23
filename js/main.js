@@ -109,7 +109,7 @@
       a.href = "mailto:juulsanders@hotmail.com?subject=" + s;
     });
     document.querySelectorAll("[data-cv]").forEach((a) => {
-      a.href = "cv/juul-sanders-cv-" + lang + ".pdf";
+      a.href = "cv/juul-sanders-cv-" + lang + ".pdf?v=20261223";
     });
   }
   function setLang(l, bewaar) {
